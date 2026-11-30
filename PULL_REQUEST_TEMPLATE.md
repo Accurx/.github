@@ -1,5 +1,3 @@
-> [flow or area affected]
-
 ## ✍️ Why (filled by humans)
 
 What problem does this solve, and what is worse without it? Two sentences is plenty.
